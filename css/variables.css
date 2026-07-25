@@ -1,0 +1,12 @@
+:root {
+  --bg-dark: #07090e;
+  --card-bg: #111622;
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+  --cyan-accent: #00f2fe;
+  --purple-accent: #7928ca;
+  --gradient-btn: linear-gradient(135deg, #00c6ff 0%, #0072ff 50%, #7928ca 100%);
+  --glow-shadow: 0 0 35px rgba(121, 40, 202, 0.45);
+  --cyan-glow: 0 0 25px rgba(0, 242, 254, 0.3);
+  --font-family: 'Plus Jakarta Sans', sans-serif;
+}

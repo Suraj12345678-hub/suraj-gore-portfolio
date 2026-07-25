@@ -1,245 +1,892 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Suraj Gore - AI Developer & Full Stack Developer Portfolio" />
-  <title>Suraj Gore | AI & Full Stack Developer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suraj Gore | Portfolio</title>
 
-  <!-- External Stylesheets -->
-  <link rel="stylesheet" href="css/variables.css" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/animation.css" />
-  <link rel="stylesheet" href="css/responsive.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Modular CSS Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
 
-  <!-- Background Particle Animation Canvas / Container -->
+  <!-- Background Particles Container -->
   <div id="particles-js"></div>
 
-  <!-- Header & Navigation -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">
-        <a href="#home">
-          <span>Suraj Gore</span>
-        </a>
-      </div>
-
-      <ul class="nav-links">
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#ai-tech">AI Tech</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <!-- Mobile Hamburger Menu Icon -->
-      <div class="hamburger" id="hamburger-menu">
-        <i class="fa-solid fa-bars"></i>
-      </div>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="#home">
+        <img src="images/logo.png" alt="Suraj Gore Logo" onerror="this.style.display='none'">
+        <span>Suraj Gore</span>
+      </a>
+    </div>
+    <nav class="nav-links">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#certifications" class="nav-link">Certifications</a>
+      <a href="#contact" class="nav-link">Contact</a>
     </nav>
   </header>
 
+  <!-- Main Content Wrapper -->
   <main>
-    <!-- HERO / HOME SECTION -->
+
+    <!-- 1. HERO / HOME SECTION -->
     <section id="home" class="hero-section">
       <div class="hero-container">
-        
-        <!-- Left Side: Hero Text & Buttons -->
-        <div class="hero-content">
-          <span class="greeting-badge">Hello, I'm</span>
-          <h1 class="hero-title">SURAJ GORE</h1>
-          <h2 class="hero-subtitle">
-            <span class="typing-text">AI Developer | Full Stack Developer</span>
-          </h2>
+        <!-- Left Hero Content -->
+        <div class="hero-left">
+          <div class="greeting-badge">HELLO, I'M</div>
+          <h1 class="hero-name">SURAJ GORE</h1>
+           <h2 class="hero-role">AI Developer <span class="divider">|</span> Full Stack Developer <span class="cursor">|</span></h2>
           <p class="hero-description">
             Building Intelligent Applications with AI, Machine Learning and Modern Web Technologies.
           </p>
 
-          <div class="hero-btns">
-            <a href="#projects" class="btn btn-primary">
+          <!-- Action Buttons -->
+          <div class="action-buttons">
+            <a href="#projects" class="btn btn-gradient">
               <i class="fa-solid fa-rocket"></i> Explore Projects
             </a>
-            <a href="resume/Resume.pdf" target="_blank" class="btn btn-secondary">
+            <a href="resume/Resume.pdf" download class="btn btn-outline">
               <i class="fa-solid fa-file-arrow-down"></i> Download Resume
             </a>
           </div>
 
+          <!-- Social Links -->
           <div class="social-links">
-            <a href="https://github.com/suraj-gore-dev" target="_blank" aria-label="GitHub">
-              <i class="fa-brands fa-github"></i> <span>GitHub</span>
+            <a href="https://github.com/suraj-gore-dev" target="_blank" class="social-badge">
+              <i class="fa-brands fa-github"></i> GitHub
             </a>
-            <a href="https://www.linkedin.com/in/suraj-gore-dev/" target="_blank" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"></i> <span>LinkedIn</span>
+            <a href="https://linkedin.com/in/suraj-gore-dev" target="_blank" class="social-badge">
+              <i class="fa-brands fa-linkedin-in"></i> LinkedIn
             </a>
-            <a href="mailto:contact@surajgore.dev" aria-label="Email">
-              <i class="fa-solid fa-envelope"></i> <span>Email</span>
+            <a href="goresuraj775@gmail.com" class="social-badge">
+              <i class="fa-solid fa-envelope"></i> Email
             </a>
           </div>
         </div>
 
-        <!-- Right Side: Profile & AI Illustration Visual -->
-        <div class="hero-image">
-          <div class="img-wrapper">
-            <img src="images/profile.png" alt="Suraj Gore Profile" class="profile-img" />
-            <img src="images/ai-robot.png" class="ai-overlay-img"/>
+        <!-- Right Profile Image Card -->
+        <div class="hero-right">
+          <div class="image-card-wrapper">
+            <div class="image-card">
+              <img src="images/profile.png" alt="Suraj Gore Profile">
+            </div>
+            <div class="floating-badge">
+              <i class="fa-solid fa-code"></i>
+            </div>
           </div>
         </div>
-
       </div>
 
-      <!-- Scroll Down Indicator -->
+      <!-- Scroll Indicator -->
       <div class="scroll-down">
-        <a href="#about">
-          <span>Scroll Down</span>
-          <i class="fa-solid fa-chevron-down"></i>
-        </a>
+        <span>Scroll Down</span>
+        <i class="fa-solid fa-chevron-down"></i>
       </div>
     </section>
 
-    <!-- SECTION PLACEHOLDERS FOR REMAINING PAGES -->
-    <section id="about" class="section"></section>
-    <section id="skills" class="section"></section>
-    <section id="ai-tech" class="section"></section>
-    <section id="projects" class="section"></section>
-    <section id="resume" class="section"></section>
-    <section id="education" class="section"></section>
-    <section id="certifications" class="section"></section>
-    <section id="achievements" class="section"></section>
-    <section id="contact" class="section"></section>
-  </main>
-
-  <!-- JavaScript Scripts -->
-  <script src="js/typing.js"></script>
-  <script src="js/particles.js"></script>
-  <script src="js/navbar.js"></script>
-  <script src="js/scroll.js"></script>
-  <script src="js/script.js"></script>
-  <!-- ABOUT ME SECTION -->
-<section id="about" class="about-section">
-  <div class="container">
-
-    <!-- Section Header -->
-    <div class="section-header">
-      <h2 class="section-title">ABOUT ME</h2>
-      <p class="section-subtitle">Building the Future with AI</p>
-    </div>
-
-    <!-- Main About Grid (Image + Bio) -->
-    <div class="about-grid">
-      <div class="about-img-box">
-        <div class="img-frame">
-          <img src="images/profile.png" alt="Suraj Gore Profile" />
-        </div>
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about-section">
+      <div class="section-header">
+        <span class="section-badge">ABOUT ME</span>
+        <h2>Building the Future with <span>AI</span></h2>
       </div>
 
-      <div class="about-bio">
-        <h3>Hello, I'm <span class="highlight">Suraj Gore</span>.</h3>
-        <p>
-          I am an aspiring <strong>AI Developer</strong> and <strong>Full Stack Developer</strong> passionate about creating intelligent software solutions that solve real-world problems.
-        </p>
-        <p>
-          My focus is on Artificial Intelligence, Machine Learning, Generative AI, and modern web development. I enjoy building scalable web applications, experimenting with AI technologies, and continuously learning new tools.
-        </p>
-        <p>
-          Currently, I am pursuing a <strong>Bachelor of Engineering in Information Technology</strong> while working on real-world projects to strengthen my technical skills.
-        </p>
-
-        <!-- Career Goal Box -->
-        <div class="career-goal-card">
-          <div class="goal-icon"><i class="fa-solid fa-bullseye"></i></div>
-          <div class="goal-text">
-            <h4>Career Goal</h4>
-            <p>To become a professional AI Engineer by building innovative AI-powered applications that create real impact.</p>
+      <div class="about-container">
+        <!-- Image & Quick Facts -->
+        <div class="about-left">
+          <div class="about-image-card">
+            <img src="images/profile.png" alt="Suraj Gore Profile">
+            <div class="glow-border"></div>
+          </div>
+          
+          <div class="quick-facts">
+            <div class="fact-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <h4>Degree</h4>
+                <p>B.E. in Information Technology</p>
+              </div>
+            </div>
+            <div class="fact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Maharashtra, India</p>
+              </div>
+            </div>
+            <div class="fact-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <h4>Status</h4>
+                <p>Open to Internship Opportunities</p>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="about-action">
-          <a href="resume/Resume.pdf" target="_blank" class="btn btn-primary">
-            <i class="fa-solid fa-file-arrow-down"></i> Download Resume
-          </a>
+        <!-- Bio & Goal -->
+        <div class="about-right">
+          <div class="bio-card">
+            <h3>Hello, I'm <span class="highlight">Suraj Gore</span> 👋</h3>
+            <p>
+              I am an aspiring <strong>AI Developer</strong> and <strong>Full Stack Developer</strong> 
+              passionate about creating intelligent software solutions that solve real-world problems.
+            </p>
+            <p>
+              My focus is on Artificial Intelligence, Machine Learning, Generative AI, and modern web development. 
+              I enjoy building scalable web applications, experimenting with AI technologies, and continuously learning new tools.
+            </p>
+            <p>
+              Currently, I am pursuing a <strong>Bachelor of Engineering in Information Technology</strong> 
+              while working on real-world projects to strengthen my technical skills.
+            </p>
+          </div>
+
+          <div class="career-goal-card">
+            <div class="goal-icon">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <div>
+              <h4>Career Goal</h4>
+              <p>To become a professional AI Engineer by building innovative AI-powered applications that create real impact.</p>
+            </div>
+          </div>
+
+          <div class="about-action">
+            <a href="resume/Resume.pdf" download class="btn btn-gradient">
+              <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+            </a>
+          </div>
         </div>
       </div>
-    </div>
 
-    <!-- Highlights Grid: What I Do & Current Focus -->
-    <div class="about-cards-grid">
-
-      <!-- What I Do Card -->
-      <div class="info-card">
-        <h3 class="card-header-title"><i class="fa-solid fa-lightbulb"></i> What I Do</h3>
-        <ul class="do-list">
-          <li><i class="fa-solid fa-robot"></i> AI Application Development</li>
-          <li><i class="fa-solid fa-globe"></i> Frontend Web Development</li>
-          <li><i class="fa-solid fa-bolt"></i> JavaScript Development</li>
-          <li><i class="fa-brands fa-python"></i> Python Programming</li>
-          <li><i class="fa-solid fa-link"></i> REST API Integration</li>
-          <li><i class="fa-solid fa-chart-line"></i> Machine Learning (Learning)</li>
-          <li><i class="fa-solid fa-brain"></i> Prompt Engineering</li>
-          <li><i class="fa-solid fa-rocket"></i> Building Real Projects</li>
-        </ul>
-      </div>
-
-      <!-- Current Focus Card -->
-      <div class="info-card">
-        <h3 class="card-header-title"><i class="fa-solid fa-rocket"></i> Current Focus</h3>
-        <ul class="focus-list">
-          <li><span class="dot"></span> AI Interview Platform</li>
-          <li><span class="dot"></span> Portfolio Website</li>
-          <li><span class="dot"></span> Learning Generative AI</li>
-          <li><span class="dot"></span> Advanced JavaScript</li>
-          <li><span class="dot"></span> Python for AI</li>
-        </ul>
-
-        <!-- Quick Facts Sub-block -->
-        <div class="quick-facts">
-          <h4><i class="fa-solid fa-chart-pie"></i> Quick Facts</h4>
-          <ul>
-            <li><i class="fa-solid fa-graduation-cap"></i> Bachelor of Engineering (IT)</li>
-            <li><i class="fa-solid fa-location-dot"></i> Maharashtra, India</li>
-            <li><i class="fa-solid fa-briefcase"></i> Open to Internship Opportunities</li>
-            <li><i class="fa-solid fa-seedling"></i> Always Learning</li>
+      <!-- What I Do & Tech Stack Cards -->
+      <div class="about-grid-container">
+        <div class="info-card">
+          <div class="card-title">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>What I Do</h3>
+          </div>
+          <ul class="skill-list-plain">
+            <li><i class="fa-solid fa-robot"></i> AI Application Development</li>
+            <li><i class="fa-solid fa-globe"></i> Frontend Web Development</li>
+            <li><i class="fa-brands fa-js"></i> JavaScript Development</li>
+            <li><i class="fa-brands fa-python"></i> Python Programming</li>
+            <li><i class="fa-solid fa-link"></i> REST API Integration</li>
+            <li><i class="fa-solid fa-brain"></i> Machine Learning</li>
+            <li><i class="fa-solid fa-brain"></i> Prompt Engineering</li>
           </ul>
         </div>
-      </div>
 
+        <div class="info-card">
+          <div class="card-title">
+            <i class="fa-solid fa-rocket"></i>
+            <h3>Current Focus</h3>
+          </div>
+          <ul class="focus-list">
+            <li><span class="bullet"></span> AI Interview Platform</li>
+            <li><span class="bullet"></span> Portfolio Website</li>
+            <li><span class="bullet"></span> Learning Generative AI</li>
+            <li><span class="bullet"></span> Advanced JavaScript</li>
+            <li><span class="bullet"></span> Python for AI</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <div class="card-title">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Tech Stack</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag highlight-tag">Python</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+<!-- Technical Skills Section -->
+<section id="skills" class="skills-section">
+  <div class="section-header">
+    <span class="section-badge">MY SKILLS</span>
+    <h2>Technical <span>Proficiency</span></h2>
+  </div>
+
+  <!-- Main Skills Grid -->
+  <div class="skills-grid">
+
+    <!-- Card 1: Programming Languages -->
+    <div class="skill-card">
+      <div class="card-icon">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <h3>Programming Languages</h3><br>
+      <div class="skill-list">
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-python"></i> Python</span>
+            <span class="level">Advanced</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-php"></i> PHP</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-java"></i> Java</span>
+            <span class="level">Basics</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+        </div>
+      </div>
     </div>
 
-    <!-- Tech Stack Grid -->
-    <div class="tech-stack-container">
-      <h3 class="card-header-title text-center"><i class="fa-solid fa-laptop-code"></i> Tech Stack</h3>
-      <div class="tech-tags">
-        <span class="tech-tag">HTML</span>
-        <span class="tech-tag">CSS</span>
-        <span class="tech-tag">JavaScript</span>
-        <span class="tech-tag">Bootstrap</span>
-        <span class="tech-tag">Python</span>
-        <span class="tech-tag">NumPy</span>
-        <span class="tech-tag">Pandas</span>
-        <span class="tech-tag">Git</span>
-        <span class="tech-tag">GitHub</span>
-        <span class="tech-tag">VS Code</span>
-        <span class="tech-tag">MySQL</span>
-        <span class="tech-tag">MongoDB</span>
+    <!-- Card 2: AI & Data Science -->
+    <div class="skill-card highlight-card">
+      <div class="card-icon">
+        <i class="fa-solid fa-brain"></i>
+      </div>
+      <h3>AI & Machine Learning</h3><br>
+      <div class="skill-list">
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-solid fa-robot"></i> Prompt Engineering</span>
+            <span class="level">Advanced</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-solid fa-chart-line"></i> NumPy & Pandas</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-solid fa-wand-magic-sparkles"></i> Generative AI</span>
+            <span class="level">Learning</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-solid fa-network-wired"></i> Machine Learning Models</span>
+            <span class="level">Learning</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3: Web Development -->
+    <div class="skill-card">
+      <div class="card-icon">
+        <i class="fa-solid fa-laptop-code"></i>
+      </div>
+      <h3>Web Development</h3><br>
+      <div class="skill-list">
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-html5"></i> HTML5 & CSS3</span>
+            <span class="level">Advanced</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-solid fa-link"></i> REST API Integration</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-info">
+            <span><i class="fa-brands fa-laravel"></i> Laravel Framework</span>
+            <span class="level">Basics</span>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4: Databases & Tools -->
+    <div class="skill-card">
+      <div class="card-icon">
+        <i class="fa-solid fa-database"></i>
+      </div>
+      <h3>Databases & Developer Tools</h3><br>
+      <div class="skill-badge-group">
+        <span class="badge"><i class="fa-solid fa-server"></i> MySQL</span>
+        <span class="badge"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+        <span class="badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+        <span class="badge"><i class="fa-brands fa-github"></i> GitHub</span>
+        <span class="badge"><i class="fa-solid fa-code"></i> VS Code</span>
+        <span class="badge"><i class="fa-solid fa-terminal"></i> Command Line</span>
       </div>
     </div>
 
   </div>
 </section>
- <!-- FOOTER -->
-  <footer>
-    <div class="footer-container">
-      <p>&copy; 2026 Suraj Gore. All rights reserved.</p>
+<!-- 4. PROJECTS SECTION -->
+<section id="projects" class="projects-section">
+  <!-- Section Title Header -->
+  <div class="section-header">
+    <span class="section-badge">MY PROJECTS</span>
+    <h2>Things I've <span>Built</span></h2>
+  </div>
+
+  <div class="projects-container">
+    
+  
+    <!-- OTHER PROJECTS GRID (Project 2, Project 3, Project 4) -->
+    <div class="secondary-projects-grid">
+      
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <img src="images\Rail.png" alt="Railway Reservation System" onerror="this.src='images/background.png'">
+        </div>
+        <div class="project-card-content">
+          <h3 class="project-title">Railway Reservation System</h3>
+          <p class="project-description">
+            A web application for train scheduling, seat allocation, ticket booking, and admin management.
+          </p>
+          <div class="tech-stack-tags">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Suraj12345678-hub/Railway-reservation-system" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <img src="images\Shopping.png" alt="Online Shopping Portal" onerror="this.src='images/background.png'">
+        </div>
+        <div class="project-card-content">
+          <h3 class="project-title">Online Shopping Portal</h3>
+          <p class="project-description">
+            An e-commerce portal providing product catalogs, interactive cart management, and seamless checkout flow.
+          </p>
+          <div class="tech-stack-tags">
+            <span>PHP</span>
+            <span>Laravel</span>
+            <span>MySQL</span>
+            <span>HTML/CSS</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Suraj12345678-hub/Online-shopping-portal" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <img src="images\Portfolio.png" alt="AI Portfolio Website" onerror="this.src='images/background.png'">
+        </div>
+        <div class="project-card-content">
+          <h3 class="project-title">AI Portfolio Website</h3>
+          <p class="project-description">
+            A responsive, interactive personal portfolio website featuring custom animations and modular file design.
+          </p>
+          <div class="tech-stack-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Particles.js</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/suraj-gore-dev" target="_blank" class="card-link">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
     </div>
-  </footer>
+
+  </div>
+</section>
+<!-- 5. EDUCATION SECTION -->
+<section id="education" class="education-section">
+  <!-- Section Title Header -->
+  <div class="section-header">
+    <span class="section-badge">EDUCATION</span>
+    <h2>My Academic <span>Journey</span></h2>
+    <p class="section-subtitle">A timeline of my educational background and continuous learning.</p>
+  </div>
+
+  <div class="education-container">
+    <div class="timeline">
+      <!-- Top Glowing Node -->
+      <div class="timeline-node top-node"></div>
+
+      <!-- Item 1: B.E. in Information Technology -->
+      <div class="timeline-item">
+        <div class="timeline-dot">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div class="education-card">
+          <div class="edu-card-header">
+            <div>
+              <h3>Bachelor of Engineering (Information Technology)</h3>
+              <p class="institution-name"><i class="fa-solid fa-building-columns"></i> MGICOET, Shegaon (SGBAU University)</p>
+            </div>
+            <div class="badge-group">
+              <span class="edu-duration"><i class="fa-regular fa-calendar-days"></i> 2023 – 2027</span>
+              <span class="edu-score"><i class="fa-solid fa-award"></i> CGPA: 7.5 / 10</span>
+            </div>
+          </div>
+
+          <hr class="edu-divider">
+
+          <div class="edu-card-body">
+            <!-- Relevant Subjects -->
+            <div class="edu-subjects">
+              <h4><i class="fa-solid fa-book-open"></i> Relevant Subjects</h4>
+              <ul class="subject-tags">
+                <li><i class="fa-solid fa-circle-check"></i> Data Structures & Algorithms</li>
+                <li><i class="fa-solid fa-circle-check"></i> Database Management System</li>
+                <li><i class="fa-solid fa-circle-check"></i> Operating Systems</li>
+                <li><i class="fa-solid fa-circle-check"></i> Computer Networks</li>
+                <li><i class="fa-solid fa-circle-check"></i> Artificial Intelligence</li>
+                <li><i class="fa-solid fa-circle-check"></i> Object Oriented Programming</li>
+              </ul>
+            </div>
+
+            <!-- Current Focus -->
+            <div class="edu-focus">
+              <h4><i class="fa-solid fa-bullseye"></i> Current Focus</h4>
+              <div class="focus-tags">
+                <span>AI Development</span>
+                <span>Full Stack Development</span>
+                <span>Python</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2: HSC (12th Grade) -->
+      <div class="timeline-item">
+        <div class="timeline-dot">
+          <i class="fa-solid fa-school"></i>
+        </div>
+
+        <div class="education-card">
+          <div class="edu-card-header">
+            <div>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="institution-name"><i class="fa-solid fa-school-flag"></i> S.P. School and Junior College, Warud</p>
+            </div>
+            <div class="badge-group">
+              <span class="edu-duration"><i class="fa-regular fa-calendar-days"></i> Graduated 2022</span>
+              <span class="edu-score highlight-score"><i class="fa-solid fa-percent"></i> 81.33%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3: SSC (10th Grade) -->
+      <div class="timeline-item">
+        <div class="timeline-dot">
+          <i class="fa-solid fa-book-bookmark"></i>
+        </div>
+
+        <div class="education-card">
+          <div class="edu-card-header">
+            <div>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="institution-name"><i class="fa-solid fa-school-flag"></i> Rig. Nagar Parishand High School, Shegaon</p>
+            </div>
+            <div class="badge-group">
+              <span class="edu-duration"><i class="fa-regular fa-calendar-days"></i> Graduated 2020</span>
+              <span class="edu-score highlight-score"><i class="fa-solid fa-percent"></i> 81.40%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Glowing Node -->
+      <div class="timeline-node bottom-node"></div>
+    </div>
+  </div>
+</section>
+<!-- 6. CERTIFICATIONS SECTION -->
+<section id="certifications" class="certifications-section">
+  <!-- Section Title Header -->
+  <div class="section-header">
+    <span class="section-badge">CERTIFICATIONS & TRAINING</span>
+    <h2>Verified <span>Credentials</span></h2>
+    <p class="section-subtitle">Professional certifications and specialized virtual internships completed.</p>
+  </div>
+
+  <div class="certifications-container">
+    <div class="certifications-grid">
+
+      <!-- Certificate 1: NPTEL Java -->
+      <div class="cert-card highlight-cert">
+        <div class="cert-header">
+          <div class="cert-logo-wrapper">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <span class="cert-badge silver-badge"><i class="fa-solid fa-medal"></i> Elite + Silver</span>
+        </div>
+
+        <div class="cert-body">
+          <h3 class="cert-title">Programming in Java</h3>
+          <p class="cert-org"><i class="fa-solid fa-building"></i> NPTEL / IIT</p>
+          
+          <div class="cert-meta">
+            <span><i class="fa-regular fa-calendar-days"></i> Completed: 2025</span>
+          </div>
+
+          <div class="cert-skills">
+            <h4>Skills Learned:</h4>
+            <div class="skill-tags">
+              <span>Java OOP</span>
+              <span>Data Structures</span>
+              <span>Exception Handling</span>
+              <span>Multithreading</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-footer">
+          <a href="resume\Programming In Java  NPTEL.pdf" target="_blank" class="btn btn-outline btn-sm cert-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <!-- Certificate 2: Full Stack Developer -->
+      <div class="cert-card">
+        <div class="cert-header">
+          <div class="cert-logo-wrapper">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <span class="cert-badge blue-badge"><i class="fa-solid fa-briefcase"></i> Virtual Internship</span>
+        </div>
+
+        <div class="cert-body">
+          <h3 class="cert-title">Java Full Stack Developer</h3>
+          <p class="cert-org"><p class="cert-org"><i class="fa-solid fa-building"></i> Eduskills / AICTE</p></p>
+          
+          <div class="cert-meta">
+            <span><i class="fa-regular fa-calendar-days"></i> Completed: 2025</span>
+          </div>
+
+          <div class="cert-skills">
+            <h4>Skills Learned:</h4>
+            <div class="skill-tags">
+              <span>Java Backend</span>
+              <span>Spring / REST API</span>
+              <span>SQL & Databases</span>
+              <span>Frontend Basics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-footer">
+          <a href="resume\Suraj  java full stack.pdf" target="_blank" class="btn btn-outline btn-sm cert-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <!-- Certificate 3: AWS AI & ML -->
+      <div class="cert-card">
+        <div class="cert-header">
+          <div class="cert-logo-wrapper aws-wrapper">
+            <i class="fa-brands fa-aws"></i>
+          </div>
+          <span class="cert-badge purple-badge"><i class="fa-solid fa-brain"></i> AI / ML Virtual Internship</span>
+        </div>
+
+        <div class="cert-body">
+          <h3 class="cert-title">AWS Academy AI & ML</h3>
+          <p class="cert-org"><i class="fa-solid fa-building"></i> AWS Academy</p>
+          
+          <div class="cert-meta">
+            <span><i class="fa-regular fa-calendar-days"></i> Completed: 2025</span>
+          </div>
+
+          <div class="cert-skills">
+            <h4>Skills Learned:</h4>
+            <div class="skill-tags">
+              <span>Machine Learning</span>
+              <span>AWS Cloud AI</span>
+              <span>Model Training</span>
+              <span>Python for AI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-footer">
+          <a href="resume\SURAJ  RAMESH  GORE 211953 (AWS).pdf" target="_blank" class="btn btn-outline btn-sm cert-btn">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- 7. CONTACT SECTION -->
+<section id="contact" class="contact-section">
+  <!-- Section Title Header -->
+  <div class="section-header">
+    <span class="section-badge">CONTACT ME</span>
+    <h2>Let's Build Something <span>Amazing</span></h2>
+    <p class="section-subtitle">
+      Have an AI project, internship opportunity, freelance work, or just want to connect? I'd love to hear from you.
+    </p>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-grid">
+
+      <!-- LEFT COLUMN: Contact Details & Social Links -->
+      <div class="contact-card info-card-wrapper">
+        <h3 class="card-title-heading"><i class="fa-solid fa-paper-plane"></i> Get In Touch</h3>
+        
+        <div class="contact-items">
+          <!-- Email Item -->
+          <div class="contact-item">
+            <div class="icon-box">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <span class="item-label">Email</span>
+              <a href="goresuraj775@gmail.com" class="item-value">goresuraj775@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- Phone Item -->
+          <div class="contact-item">
+            <div class="icon-box">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <span class="item-label">Phone</span>
+              <a href="tel:+919876543210" class="item-value">+91 9322767980</a>
+            </div>
+          </div>
+
+          <!-- Location Item -->
+          <div class="contact-item">
+            <div class="icon-box">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <span class="item-label">Location</span>
+              <p class="item-value-text">Maharashtra, India</p>
+            </div>
+          </div>
+
+          <!-- Availability Item -->
+          <div class="contact-item">
+            <div class="icon-box">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div>
+              <span class="item-label">Availability</span>
+              <p class="item-value-text highlight-text">Open for Internships & Projects</p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="contact-divider">
+
+        <!-- Social Media Links -->
+        <div class="social-connect">
+          <span class="item-label">Social Links</span>
+          <div class="social-badges-group">
+            <a href="https://github.com/suraj-gore-dev" target="_blank" class="social-badge-btn">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://linkedin.com/in/suraj-gore-dev" target="_blank" class="social-badge-btn">
+              <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+            </a>
+            <a href="goresuraj775@gmail.com" class="social-badge-btn">
+              <i class="fa-solid fa-envelope"></i> Email
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Interactive Contact Form -->
+      <div class="contact-card form-card-wrapper">
+        <h3 class="card-title-heading"><i class="fa-solid fa-message"></i> Send Message</h3>
+        
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project, Internship, Inquiry..." required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gradient send-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- 8. FOOTER SECTION -->
+<footer class="site-footer">
+  <div class="footer-container">
+    
+    <!-- Top Footer Grid -->
+    <div class="footer-top">
+      
+      <!-- Column 1: Brand & Personal Mission -->
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-icon">&lt;/&gt;</span> Suraj<span>Gore</span>
+        </a>
+        <p class="user-title">Full Stack Developer & AI Enthusiast</p>
+        <p class="mission-statement">
+          "Passionate about crafting scalable backend solutions, building intelligent AI applications, and turning ideas into impactful digital products."
+        </p>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Social & Contact Shortcuts -->
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-icons">
+          <a href="https://github.com/suraj-gore-dev" target="_blank" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/suraj-gore-dev" target="_blank" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+        <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Maharashtra, India</p>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider">
+
+    <!-- Bottom Copyright Section -->
+    <div class="footer-bottom">
+      <p class="copyright-text">
+        © <span id="current-year"></span> All Rights Reserved.
+      </p>
+      <p class="developer-credit">
+        Designed & Developed by <span>Suraj Gore</span>
+      </p>>
+    </div>
+
+  </div>
+</footer>
+</main>
+  <!-- JavaScript Modules -->
+  <script src="js/variables.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
