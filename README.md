@@ -4,7 +4,7 @@ A professional portfolio website built using HTML, CSS, and JavaScript to showca
 
 🚀 Live Website
 
-👉 https://suraj-gore-dev.github.io/portfolio/
+https://suraj-gore-portfolio.vercel.app
 
 📌 Features
 
