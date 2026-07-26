@@ -1,35 +1,69 @@
-# Suraj Gore - Developer Portfolio
+🌐 Personal Portfolio Website
 
-Welcome to the official repository of my personal developer portfolio. This website highlights my background as an Information Technology student, showcasing my featured web applications, backend development experience, and artificial intelligence projects.
+A professional portfolio website built using HTML, CSS, and JavaScript to showcase my skills, projects, and education.
 
-## Portfolio Preview
+🚀 Live Website
 
-![Portfolio Screenshot](images\portfolio-preview.png)
+👉 https://suraj-gore-dev.github.io/portfolio/
 
-## Key Features
+📌 Features
 
-- Modern and Responsive: Fully responsive layout built to fit desktop, tablet, and mobile screens.
-- Interactive Showcase Frame: Browser mockup section built to highlight core web applications.
-- Clean Animations and UI: Dark-mode themed interface powered by custom CSS gradients and flexbox/grid layouts.
+- Modern and clean user interface
+- Responsive design for mobile and desktop
+- Interactive device frame and smooth animations
+- Structured sections for About, Skills, Projects, and Education
+- Contact form integration for direct email delivery
 
-## Tech Stack
+🛠️ Tech Stack
 
-- Frontend: HTML5, CSS3, JavaScript (ES6+)
-- Icons and Styling: Font Awesome, Google Fonts
-- Integrations: Web3Forms API
-- Tools and Platform: Git, GitHub
+💻 Programming Languages
 
-## Project Structure
+- Python
+- Java
+- PHP
+- JavaScript
 
-portfolio/
-|-- index.html              (Main HTML markup)
-|-- script.js               (Interactive scripts and effects)
-|-- portfolio-preview.png   (Homepage screenshot)
-`-- css/
-    |-- style.css           (Core styling and theme)
-    `-- responsive.css      (Mobile responsiveness)
+🌐 Web Technologies
 
-## How to Run Locally
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+
+⚙️ Tools & Technologies
+
+- Docker
+- Git & GitHub
+- Web3Forms API
+- VS Code
+
+🗄️ Database
+
+- MySQL
+
+📂 Projects Included
+
+1️⃣ Railway Reservation System
+
+- Web-based booking management application
+- PHP backend with MySQL database integration
+- Feature-rich interface for searching trains and managing reservations
+
+2️⃣ Online Shopping Portal
+
+- E-commerce platform with catalog and category navigation
+- User cart management and checkout UI
+
+📚 Education
+
+- Pursuing B.E / B.Tech in Information Technology
+
+📞 Contact
+
+- Email: goresuraj775@gmail.com
+- GitHub: https://github.com/Suraj12345678-hub
+- LinkedIn: https://linkedin.com/in/suraj-gore-dev
+
+📌 How to Run Locallys
 
 1. Clone the repository:
    git clone https://github.com/suraj-gore-dev/portfolio.git
@@ -37,12 +71,4 @@ portfolio/
 2. Navigate into the project directory:
    cd portfolio
 
-3. Open in browser:
-   Open index.html in your web browser or run it using VS Code Live Server.
-
-## Connect With Me
-
-- Name: Suraj Gore
-- GitHub: https://github.com/suraj-gore-dev
-- LinkedIn: https://linkedin.com/in/suraj-gore-dev
-- Email:goresuraj775@gmail.com
+3. Open index.html in your web browser.
