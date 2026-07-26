@@ -32,7 +32,7 @@ portfolio/
 ## How to Run Locally
 
 1. Clone the repository:
-   git clone https://github.com/suraj-gore-dev/portfolio.git
+   git clone http://127.0.0.1:5500/index.html
 
 2. Navigate into the project directory:
    cd portfolio
