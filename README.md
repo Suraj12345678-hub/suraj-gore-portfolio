@@ -15,7 +15,6 @@ Welcome to the official repository of my personal developer portfolio. This webs
 ## Tech Stack
 
 - Frontend: HTML5, CSS3, JavaScript (ES6+)
-- Backend and Database Skills: Python, Java, PHP, MySQL
 - Icons and Styling: Font Awesome, Google Fonts
 - Integrations: Web3Forms API
 - Tools and Platform: Git, GitHub
