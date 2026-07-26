@@ -4,7 +4,7 @@ Welcome to the official repository of my personal developer portfolio. This webs
 
 ## Portfolio Preview
 
-![Portfolio Screenshot](portfolio-preview.png)
+![Portfolio Screenshot](images\portfolio-preview.png)
 
 ## Key Features
 
