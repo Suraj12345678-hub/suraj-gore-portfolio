@@ -33,11 +33,7 @@ portfolio/
 
 1. Clone the repository:
    git clone http://127.0.0.1:5500/index.html
-
-2. Navigate into the project directory:
-   cd portfolio
-
-3. Open in browser:
+2. Open in browser:
    Open index.html in your web browser or run it using VS Code Live Server.
 
 ## Connect With Me
